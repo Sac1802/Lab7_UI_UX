@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1280" />
+  <title>Login – Jala University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-center">
+    <div class="app">
+
+      <div class="left-panel">
+
+        <div class="logo-wrap">
+          <img src="img/logo.png" alt="Jala University" class="logo-img" />
+        </div>
+
+        <div class="form-section">
+          <div class="form-box">
+
+            <div class="heading-block">
+              <h1 class="heading">Nice to see you again</h1>
+              <p class="subheading">Log in to continue your learning journey</p>
+            </div>
+
+            <div class="form">
+
+              <div class="field-group">
+                <label class="field-label" for="email">Email</label>
+                <div class="input-wrap">
+                  <input type="email" id="email" name="email"
+                    class="field-input" placeholder="you@example.com" autocomplete="email" />
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="password">Password</label>
+                <div class="input-wrap pw-wrap">
+                  <input type="password" id="password" name="password"
+                    class="field-input" placeholder="••••••••" autocomplete="current-password" />
+                  <button class="toggle-pw" type="button" aria-label="Toggle password visibility">
+                    <img src="https://www.figma.com/api/mcp/asset/ed0ea226-e536-497c-8426-a09b05a63973" alt="" class="eye-icon" />
+                  </button>
+                </div>
+              </div>
+
+              <div class="options-row">
+                <label class="remember-label">
+                  <input type="checkbox" id="remember" name="remember" class="real-cb" />
+                  <span class="cb-box"></span>
+                  <span class="cb-text">Remember me</span>
+                </label>
+                <a href="#" class="forgot-link">Forgot password?</a>
+              </div>
+
+              <div class="btn-margin">
+                <button type="button" class="btn-signin">Sign in</button>
+              </div>
+
+            </div>
+
+            <div class="create-row">
+              <span class="create-plain">Don't have an account?</span>
+              <a href="#" class="create-link">Create account</a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <div class="right-panel">
+        <div class="right-scrim"></div>
+
+        <div class="testimonial-card">
+          <p class="testimonial-quote">"Jala University gave me the skills and the community to land my first software engineering role — 100% online, at my own pace."</p>
+          <div class="testimonial-author-wrap">
+            <div class="testimonial-author">
+              <div class="avatar"><span class="avatar-text">JP</span></div>
+              <div class="author-info">
+                <span class="author-name">Juan Perez</span>
+                <span class="author-role">Software Engineer · Class of 2026</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>

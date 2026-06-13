@@ -1,0 +1,423 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  background: #02070d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Ubuntu', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-center {
+  width: 1280px;
+  height: 832px;
+  flex-shrink: 0;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.04);
+}
+
+.app {
+  display: flex;
+  width: 1280px;
+  height: 832px;
+  background: #02070d;
+}
+
+.left-panel {
+  width: 480px;
+  height: 832px;
+  flex-shrink: 0;
+  background: #02070d;
+  display: flex;
+  flex-direction: column;
+  padding: 56px;
+  position: relative;
+  z-index: 2;
+}
+
+.logo-wrap {
+  padding-bottom: 48px;
+  flex-shrink: 0;
+}
+
+.logo-img {
+  width: 180px;
+  height: 56px;
+  object-fit: contain;
+  display: block;
+}
+
+.form-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.form-box {
+  width: 368px;
+  display: flex;
+  flex-direction: column;
+}
+
+.heading-block {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0;
+}
+
+.heading {
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: normal;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.subheading {
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #797f88;
+  padding-top: 4px;
+  white-space: nowrap;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  padding-top: 32px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-group:nth-child(1) {
+  padding-bottom: 24px;
+}
+
+.field-group:nth-child(2) {
+  padding-bottom: 16px;
+}
+
+.field-label {
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  color: #797f88;
+}
+
+.input-wrap {
+  position: relative;
+}
+
+.field-input {
+  width: 368px;
+  height: 56px;
+  padding: 0 16.91px;
+  background: #21262b;
+  border: 0.909px solid #333b42;
+  border-radius: 4px;
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #ffffff;
+  outline: none;
+  transition: border-color 0.2s;
+  display: block;
+}
+
+.field-input:focus {
+  border-color: #007aff;
+}
+
+.field-input::placeholder {
+  color: #5f656e;
+}
+
+.pw-wrap .field-input {
+  padding-right: 48.91px;
+}
+
+.toggle-pw {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  line-height: 0;
+}
+
+.eye-icon {
+  width: 18px;
+  height: 18px;
+  display: block;
+  opacity: 0.6;
+}
+
+.options-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 32px;
+}
+
+.remember-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.real-cb {
+  display: none;
+}
+
+.cb-box {
+  width: 15.994px;
+  height: 15.994px;
+  border: 0.909px solid #797f88;
+  border-radius: 3px;
+  background: transparent;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.real-cb:checked + .cb-box {
+  background: #007aff;
+  border-color: #007aff;
+}
+
+.real-cb:checked + .cb-box::after {
+  content: '';
+  display: block;
+  width: 8px;
+  height: 4px;
+  border-left: 1.5px solid #fff;
+  border-bottom: 1.5px solid #fff;
+  transform: rotate(-45deg) translateY(-1px);
+}
+
+.cb-text {
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: normal;
+  color: #797f88;
+}
+
+.forgot-link {
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  color: #007aff;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.forgot-link:hover {
+  opacity: 0.8;
+}
+
+.btn-margin {
+  padding-bottom: 32px;
+}
+
+.btn-signin {
+  width: 368px;
+  height: 52px;
+  background: #007aff;
+  color: #ffffff;
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  border: none;
+  border-radius: 52px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  display: block;
+}
+
+.btn-signin:hover {
+  background: #0066d6;
+}
+
+.btn-signin:active {
+  transform: scale(0.99);
+}
+
+.create-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.create-plain {
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: normal;
+  color: #797f88;
+  white-space: nowrap;
+}
+
+.create-link {
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  color: #007aff;
+  text-decoration: none;
+  text-align: center;
+  white-space: nowrap;
+  transition: opacity 0.2s;
+}
+
+.create-link:hover {
+  opacity: 0.8;
+}
+
+.right-panel {
+  flex: 1;
+  height: 832px;
+  position: relative;
+  overflow: hidden;
+  background-image: url('img/rain.jpg');
+  background-size: cover;
+  background-position: center center;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 26px 64px;
+}
+
+.right-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #02070d 0%,
+    rgba(2,7,13,0.15) 50%,
+    rgba(1,3,6,0.112) 62.5%,
+    rgba(0,1,2,0.075) 75%,
+    rgba(0,0,0,0.038) 87.5%,
+    rgba(0,0,0,0) 100%
+  );
+  z-index: 0;
+  pointer-events: none;
+}
+
+.testimonial-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  background: rgba(2, 7, 13, 0.55);
+  border: 0.909px solid rgba(255, 255, 255, 0.10);
+  border-radius: 12px;
+  padding: 20.909px 24.909px;
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-quote {
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 24px;
+  color: #d7dde4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.testimonial-author-wrap {
+  padding-top: 16px;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.avatar {
+  width: 35.994px;
+  height: 35.994px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,
+    #0053ff 0%, #005aff 7.14%, #0060ff 14.29%, #0066ff 21.43%,
+    #006cff 28.57%, #0072ff 35.71%, #0078ff 42.86%, #007dff 50%,
+    #0083ff 57.14%, #0088ff 64.29%, #008dff 71.43%, #0092ff 78.57%,
+    #0097ff 85.71%, #009cff 92.86%, #00a1ff 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatar-text {
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 21px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.author-name {
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 18px;
+  color: #d7dde4;
+  white-space: nowrap;
+  display: block;
+}
+
+.author-role {
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(209, 221, 235, 0.50);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+}
